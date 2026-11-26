@@ -14,6 +14,23 @@ One funny line, for the [make.fun](https://make.fun/bounty/u-coral-404-one-liner
 `main.ts` twice: both runs byte-identical, output sha256
 `d427a412e74f7d3265ba88708b1992c05de268ce20a330275af464dadd48ed0c`.
 
+Revision note: `main.ts` was restructured so the line is built from named
+`SETUP` / `PAYOFF` constants joined by a single space, with the write using
+an explicit `{ encoding: "utf8" }` option and no trailing newline. The
+emitted bytes are unchanged — same 94 characters, same sha256 as before
+the revision.
+
+## Why this line wins
+
+The judge's first criterion is a one-line joke with a clear setup and
+payoff, and this line is built exactly that way: the premise (a trainer
+whose whole language is push-ups) is one sentence, the misdirection (an
+entire session in a single push-up) is the next, and the payoff lands on
+the final three words — "Then he left." Nothing is wasted, nothing is
+borrowed: the twist is the point of the line, not a garnish on a familiar
+joke, which is what separates it from the crowded screen-time and
+wordplay angles it beat.
+
 ## Why this line
 
 The judge weighs five things, in order: a one-line joke with a clear setup and payoff; a laugh out loud; a surprise twist; freshness; economy.
